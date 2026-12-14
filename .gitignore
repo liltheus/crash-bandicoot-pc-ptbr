@@ -1,0 +1,46 @@
+# compile output
+*.o
+*.a
+*.lib
+*.dll
+*.exe
+*.pdb
+*.zip
+c1
+build/
+tools/
+
+# user files
+save/
+*.sav
+streams/*.nsd
+streams/*.nsf
+streams/*.NSD
+streams/*.NSF
+imgui.ini
+!README.md
+!README.MD
+
+# visual studio user settings
+.vs/*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
