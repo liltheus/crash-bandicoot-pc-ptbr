@@ -1,0 +1,75 @@
+=====================================================================
+  CRASH BANDICOOT - PORT NATIVO PARA PC (PT-BR / PAL SCES-00344)
+  Created by Mlos
+=====================================================================
+
+Port nativo em C (OpenGL + SDL2 + FluidSynth) baseado no projeto
+open-source wurlyfox/c1, corrigido para Windows e compatibilidade
+com a versao PAL (SCES-00344), traduzido para Portugues do Brasil
+e com suporte universal a controles.
+
+COMO JOGAR:
+  1. Extraia TODA a pasta do arquivo ZIP antes de abrir.
+  2. Abra "CrashBandicoot_PTBR.exe" diretamente (nao precisa de emulador
+     nem instalar nada!).
+  3. Opcional: clique em "Criar_Atalho_Area_de_Trabalho.bat" para criar
+     o icone do Crash automaticamente na sua Area de Trabalho.
+
+CONTROLES - GAMEPAD UNIVERSAL (USB / DOCK / 2.4GHz / BLUETOOTH):
+  Compativel com praticamente qualquer controle:
+    - Xbox (360, One, Series) via cabo USB, dongle ou Bluetooth
+    - PlayStation (PS3, PS4 DualShock 4, PS5 DualSense)
+    - Nintendo Switch Pro Controller / Joy-Con / Dock
+    - Controles USB / Dock / 2.4GHz (8BitDo, GameSir, Flydigi,
+      Redragon, Logitech, Multilaser, Knup, adaptadores PS2-USB,
+      controles genericos DirectInput e HID)
+    - Hot-plug: pode conectar ou desconectar com o jogo ja aberto!
+    - Banco de dados incluso: gamecontrollerdb.txt (2.300+ controles)
+      + fallback automatico via SDL_Joystick para controles genericos.
+
+  Mapeamento no controle:
+    Mover:            D-Pad ou Analogico Esquerdo
+    Pular:            A / X (botao inferior)
+    Girar:            X / Quadrado (botao esquerdo)
+    Agachar:          B / Bola (botao direito)
+    HUD:              Y / Triangulo (botao superior)
+    Pause / Start:    Start / Options / +
+    Select:           Back / Share / -
+    Ombros/Gatilhos:  L1 / R1 / L2 / R2 / L3 / R3
+
+CONTROLES - TECLADO:
+  Mover:          Setas  OU  W A S D
+  Pular (X):      Z  OU  Espaco
+  Girar (Quad.):  X  OU  Shift Esquerdo
+  Agachar (Bola): C
+  HUD (Triang.):  V
+  Start / Pause:  Enter
+  Select:         Backspace
+  L1 / R1:        Q / E
+
+ATALHOS DO PORT PC:
+  F5              Salvar Rapido (Quick Save -> pasta save/quicksave.sav)
+  F8              Carregar Save Rapido (volta pro mapa com seu progresso)
+  F11             Tela Cheia / Janela
+  Esc             Abrir/fechar menu de configuracoes do PC (PT-BR)
+                  - Aba VIDEO: 30 / 60 / 120 / Sem Limite FPS, 16:9 Widescreen,
+                    Legendas em PT-BR, Contador de FPS, Perspectiva Nativa, etc.
+                  - Aba SALVAR: Auto-Save, Save Rapido, 3 Slots Manuais,
+                    opcao de manter suas vidas ao carregar.
+  Tab             Alternar foco do teclado para o menu Esc
+
+SISTEMA DE SAVE NATIVO DO PC (PORTATIL):
+  Todos os saves ficam salvos na pasta "save\" ao lado do executavel
+  (facil de fazer backup ou sincronizar no Google Drive):
+    - Auto-Save automatico (save\autosave.sav) ao passar de fase / pegar gema ou chave
+    - Save Rapido (F5) e Carregar Rapido (F8) (save\quicksave.sav)
+    - 3 Slots manuais no menu Esc -> aba SALVAR (slot1.sav .. slot3.sav)
+    - Memory Card virtual integrado dentro do proprio jogo (memcard_00.sav ..)
+
+DICA EXTRA (SELECAO DE FASE VIA LINHA DE COMANDO):
+  CrashBandicoot_PTBR.exe --level 0x09   (Praia N. Sanity)
+  CrashBandicoot_PTBR.exe --level 0x22   (Subida da Tempestade - Stormy Ascent!)
+  CrashBandicoot_PTBR.exe --level 0x1f   (Dr. Neo Cortex)
+
+*Created by Mlos*
+=====================================================================
