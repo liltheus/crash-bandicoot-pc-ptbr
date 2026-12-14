@@ -1,0 +1,89 @@
+# Issues
+
+## General
+
+- colors are slightly different from psx (map differently?)
+- demo mode does not function correctly
+- attempting to enter the options menu causes the game to crash
+- tree change tracking implementation is broken
+
+## Per-level
+
+### Map
+
+- textures fail to load in some instances
+
+### N. Sanity Beach
+
+### Jungle Rollers
+
+### The Great Gate
+
+### Boulders
+
+### Upstream
+
+### Rolling Stones
+
+- falling pegs seem to be positioned slightly higher than Crash when Crash stands on them (swpersp mode only)
+
+### Papu Papu
+
+### Hog Wild
+
+### Native Fortress
+
+### Up The Creek
+
+### Ripper Roo
+
+### The Lost City
+
+### Temple Ruins
+
+### Road To Nowhere
+
+### Boulder Dash
+
+### Whole Hog
+
+### Sunset Vista
+
+### Koala Kong
+
+### Heavy Machinery
+
+### Cortex Power
+
+### Generator Room
+
+### Toxic Waste
+
+### Pinstripe
+
+### The High Road
+
+### Slippery Climb
+
+### Lights Out
+
+- object shading is incorrect
+
+### Fumbling in the Dark
+
+### Jaws of Darkness
+
+### Castle Machinery
+
+### N. Brio
+
+- green blobs deal no damage 
+
+### The Lab
+
+### The Great Hall
+
+### N. Cortex
+
+### Stormy Ascent
+
